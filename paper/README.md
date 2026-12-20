@@ -139,10 +139,11 @@ CHARMM-to-Fourier preparation and its zero-difference LAMMPS check are included.
 Upload `lammps2openmm-preprint.zip` as the accompanying reproducibility material
 where the submission service supports it. It contains the software snapshot;
 the manuscript does not claim that this package already has a public DOI.
-The first `lammps2openmm` release, version 0.1.0, is published at
-https://pypi.org/project/lammps2openmm/0.1.0/ Both uploaded file hashes match the checked local artifacts. The numerical modules were moved without
-changing their contents; package metadata, entry points and compatibility aliases
-are recorded separately from the original benchmark source hashes.
+Version 0.1.1 is published at
+https://pypi.org/project/lammps2openmm/0.1.1/. Both uploaded file hashes match
+the checked local artifacts. Namespace and temporary-prefix changes are recorded
+separately from the original benchmark source hashes; numerical operations are
+unchanged.
 
 The related AMBER2LAMMPS DOI metadata was verified through Crossref. The
 GLYCAM06 citation metadata was checked against the publisher/Crossref record.
@@ -152,8 +153,7 @@ input provenance is recorded with the fixture. The repository and manuscript hav
 ## Current namespace
 
 The source uses only the `lammps2openmm` Python package and command. Version
-0.1.1 is prepared for the next release; PyPI currently hosts the first release,
-0.1.0. The namespace cleanup removes compatibility aliases and updates temporary
+0.1.1 is published on PyPI. The namespace cleanup removes compatibility aliases and updates temporary
 file prefixes. It does not change numerical operations or the input/output formats.
 Original benchmark hashes and historical logs remain intact in the provenance
 record. The current implementation supports only the stated AMBER-family forms.

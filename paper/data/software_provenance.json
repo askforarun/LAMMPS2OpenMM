@@ -25,7 +25,7 @@
   "validation_stage_directory": "scratchpad/preprint_refresh_20261215/checked",
   "note": "Current code hashes describe the canonical namespace only. Original benchmark hashes and historical logs retain their original names. The namespace cleanup changes no numerical operations.",
   "source_archive": "lammps2openmm-source.tar.gz",
-  "source_archive_sha256": "39c59a1eb7666fc02bf8627e206d54ebb9bd17f7ffa0c75aa2f81fc12fb2131c",
+  "source_archive_sha256": "0f223fc98062ea3524fee4c1bf00093acda1fc6de9a505fbd5283b126f006358",
   "manuscript_author_statements": {
     "funding": "This work received no funding.",
     "competing_interests": "The author declares no competing financial interests.",
@@ -85,14 +85,14 @@
   },
   "pypi_release": {
     "name": "lammps2openmm",
-    "version": "0.1.0",
-    "url": "https://pypi.org/project/lammps2openmm/0.1.0/",
-    "verified_on": "2026-12-17",
+    "version": "0.1.1",
+    "url": "https://pypi.org/project/lammps2openmm/0.1.1/",
+    "verified_on": "2026-12-20",
     "files_sha256": {
-      "lammps2openmm-0.1.0-py3-none-any.whl": "463718c1994122daf2c3ca929522dbdb4164a4a36b823573e14591d710a7d79b",
-      "lammps2openmm-0.1.0.tar.gz": "cd04580fe9ccf2f67873ec0555d1e913e90e624157567d26e5edffec0e6a475f"
+      "lammps2openmm-0.1.1-py3-none-any.whl": "c6c75b6491b2811c849b8fd83d117076d3748b47d5f27682a81709d2fb6499dc",
+      "lammps2openmm-0.1.1.tar.gz": "154c1c4272e7b14e77d9aa427102d2463d8d4c375750215369d8b701ca3e3c09"
     },
-    "verification": "Public PyPI JSON API hashes match both local upload artifacts"
+    "verification": "Public PyPI JSON API hashes match both local checked upload artifacts"
   },
   "namespace_cleanup": {
     "date": "2026-12-20",
@@ -112,7 +112,7 @@
         "change": "TemporaryDirectory prefix only; numerical operations unchanged"
       }
     },
-    "release_status": "Prepared for upload; PyPI 0.1.0 is unchanged",
+    "release_status": "Published on PyPI as 0.1.1; both uploaded hashes verified 2026-12-20",
     "checks": {
       "regression_tests": "49 passed",
       "wheel_and_sdist": "Twine checks passed",
@@ -121,5 +121,18 @@
       ],
       "active_python_files_contain_old_name": false
     }
-  }
+  },
+  "pypi_release_history": [
+    {
+      "name": "lammps2openmm",
+      "version": "0.1.0",
+      "url": "https://pypi.org/project/lammps2openmm/0.1.0/",
+      "verified_on": "2026-12-17",
+      "files_sha256": {
+        "lammps2openmm-0.1.0-py3-none-any.whl": "463718c1994122daf2c3ca929522dbdb4164a4a36b823573e14591d710a7d79b",
+        "lammps2openmm-0.1.0.tar.gz": "cd04580fe9ccf2f67873ec0555d1e913e90e624157567d26e5edffec0e6a475f"
+      },
+      "verification": "Public PyPI JSON API hashes match both local upload artifacts"
+    }
+  ]
 }

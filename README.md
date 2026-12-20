@@ -55,7 +55,7 @@ with the same checks before simulation.
 
 ### 1. Install
 
-Use Python 3.11 or newer. [LAMMPS2OpenMM 0.1.0 is available on PyPI](https://pypi.org/project/lammps2openmm/0.1.0/):
+Use Python 3.11 or newer. [LAMMPS2OpenMM 0.1.1 is available on PyPI](https://pypi.org/project/lammps2openmm/0.1.1/):
 
 ```bash
 python -m pip install lammps2openmm
@@ -80,9 +80,7 @@ For conversion only, omit the extra: `python -m pip install .`.
 The tutorial commands below use files from the repository root, including
 when the converter itself was installed from PyPI.
 
-The GitHub source prepares version 0.1.1 using only the `lammps2openmm`
-package and command. PyPI currently hosts version 0.1.0; the namespace cleanup
-will be included in the next upload.
+Version 0.1.1 uses only the `lammps2openmm` Python package and command.
 
 Validation additionally requires a LAMMPS executable with the `fourier`
 dihedral style and long-range electrostatics available. Select its name or
