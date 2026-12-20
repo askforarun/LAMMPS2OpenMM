@@ -135,7 +135,7 @@ def convert(data_file, output, residue_blocks, *, elements=None, one_four_scalin
         )
     sizes, names, counts = zip(*residue_blocks)
 
-    with TemporaryDirectory(prefix="lammps2amber-") as temporary:
+    with TemporaryDirectory(prefix="lammps2openmm-") as temporary:
         work = Path(temporary)
         snapshot = work / "snapshot.lammps"
         snapshot.write_text("\n".join(normalized_snapshot(data.decode().splitlines())) + "\n")

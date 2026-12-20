@@ -1,22 +1,15 @@
 {
   "collected_at_utc": "2026-12-15T16:59:51.633582+00:00",
   "code_files_sha256": {
-    "lammps2amber/__init__.py": "90bd062912abf3ab45d48ae0cfd50bc3b5c7bcb5d6b01fad9fa945041bb4f461",
-    "lammps2amber/_input.py": "68b2b36e97533ee7006ec8d6c03073a8662371fd691cc4dbad02cbd1b0c40a3d",
-    "lammps2amber/_lammps_to_gro.py": "962c0c777964fc658c9444bd47769aed186932341bc9ca641a353d8d15e3302e",
-    "lammps2amber/cli.py": "68676888d79544c8d0a341e18fc69afed699bdf3f4698ab931432472d933cf37",
-    "lammps2amber/conversion.py": "d99f71efec0e389dbb9b0d5f878302e0b1968b625eb2fca299da659498486af3",
-    "lammps2amber/percolation.py": "188c685d6d80ee0fcf4519e01a1eb237a837b8049183b15bfc24b36383505891",
-    "lammps2amber/validation.py": "0f82af81cf81b78dc68c0fb2b9e95ff79e8a0ccff1129489ce31766a8c5d8a2d",
     "lammps2openmm/__init__.py": "ecffa29764e9307677bb3626d2972d1a676e1f2d9dc10682cfad61397182d5c5",
     "lammps2openmm/__main__.py": "8400db9ee6fcaa8f5d0bb173d776246f38f3d6cc95332ee69ed1f6ae933e0c89",
     "lammps2openmm/_input.py": "cc444c36131111801cc2574de40af4590ccaab52581f43f5ce1395105b9ba228",
     "lammps2openmm/_lammps_to_gro.py": "345fc07ef0e2d67b8ed5ca06c07367001b1b157761c8d39870d649215debcdf5",
     "lammps2openmm/cli.py": "e634794c7ff546ae914e79399b5238b8c8d56c64c3c7bf2ac1a03224e7ab0bc1",
-    "lammps2openmm/conversion.py": "7d2272224597a356698a49e82cd5f44b2ea2081bc3efa25b3860c80a2135a3dc",
+    "lammps2openmm/conversion.py": "0bf546328aa506ada0e28454c800b44586f9e917b1409312ee45ea8dd6fb03b0",
     "lammps2openmm/percolation.py": "81dccafec5783d9c755fba9d96527ba84f6781baddb53cfb1af4a2f7b47ac97d",
-    "lammps2openmm/validation.py": "29618250a7b1a5dce6dd5fc9c8343fbecc8f750851b341cbc09ecfc9233894fb",
-    "pyproject.toml": "9924ee9f444807b12296af3026d5e4323aa7ddde83cfc91df9f788c754e8e893"
+    "lammps2openmm/validation.py": "ee7792e1be54089a3b8a73e2e4edab90b5550c0b011f5d620d885bdb0e94f487",
+    "pyproject.toml": "7d7b99dc6d9e557eed93ea1aa18ed523e4e8f89174f91fd8fdaf2c26f1adc14e"
   },
   "data_files_sha256": {
     "network_checks.json": "fcaae75a1da085976aa62a1cd1d9c07ad010fbd2dfea429a886edd1f0541e7e8",
@@ -30,9 +23,9 @@
   },
   "conversion_stage_directory": "scratchpad/preprint_refresh_20261215/results",
   "validation_stage_directory": "scratchpad/preprint_refresh_20261215/checked",
-  "note": "Current snapshot hashes and original benchmark hashes are recorded separately; the numerical modules are identical across the project rename.",
+  "note": "Current code hashes describe the canonical namespace only. Original benchmark hashes and historical logs retain their original names. The namespace cleanup changes no numerical operations.",
   "source_archive": "lammps2openmm-source.tar.gz",
-  "source_archive_sha256": "b505048e662d03587c5c3c2c6674a3c8bbf9372dd813ee923315b26b38f5b5e5",
+  "source_archive_sha256": "39c59a1eb7666fc02bf8627e206d54ebb9bd17f7ffa0c75aa2f81fc12fb2131c",
   "manuscript_author_statements": {
     "funding": "This work received no funding.",
     "competing_interests": "The author declares no competing financial interests.",
@@ -100,5 +93,33 @@
       "lammps2openmm-0.1.0.tar.gz": "cd04580fe9ccf2f67873ec0555d1e913e90e624157567d26e5edffec0e6a475f"
     },
     "verification": "Public PyPI JSON API hashes match both local upload artifacts"
+  },
+  "namespace_cleanup": {
+    "date": "2026-12-20",
+    "source_version": "0.1.1",
+    "namespace": "lammps2openmm",
+    "cli": "lammps2openmm",
+    "compatibility_aliases_removed": true,
+    "temporary_prefix_changes": {
+      "lammps2openmm/conversion.py": {
+        "previous_sha256": "7d2272224597a356698a49e82cd5f44b2ea2081bc3efa25b3860c80a2135a3dc",
+        "current_sha256": "0bf546328aa506ada0e28454c800b44586f9e917b1409312ee45ea8dd6fb03b0",
+        "change": "TemporaryDirectory prefix only; numerical operations unchanged"
+      },
+      "lammps2openmm/validation.py": {
+        "previous_sha256": "29618250a7b1a5dce6dd5fc9c8343fbecc8f750851b341cbc09ecfc9233894fb",
+        "current_sha256": "ee7792e1be54089a3b8a73e2e4edab90b5550c0b011f5d620d885bdb0e94f487",
+        "change": "TemporaryDirectory prefix only; numerical operations unchanged"
+      }
+    },
+    "release_status": "Prepared for upload; PyPI 0.1.0 is unchanged",
+    "checks": {
+      "regression_tests": "49 passed",
+      "wheel_and_sdist": "Twine checks passed",
+      "wheel_entry_points": [
+        "lammps2openmm"
+      ],
+      "active_python_files_contain_old_name": false
+    }
   }
 }

@@ -354,7 +354,7 @@ def validate(data_file, bundle, output, *, lmp="lmp", platform="CPU", kspace="pp
         raise ValueError("Each box length must exceed twice the validation cutoff")
 
     # Validate copies of the exact bytes checked against the manifest.
-    with TemporaryDirectory(prefix="lammps2amber-check-") as temporary:
+    with TemporaryDirectory(prefix="lammps2openmm-check-") as temporary:
         work = Path(temporary)
         for name in AMBER_FILES:
             content = (bundle / name).read_bytes()

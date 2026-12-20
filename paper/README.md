@@ -149,15 +149,13 @@ GLYCAM06 citation metadata was checked against the publisher/Crossref record.
 The cellulose model uses the CelluloseForge crystallographic builder; exact
 input provenance is recorded with the fixture. The repository and manuscript have been pushed to the public GitHub repository.
 
-## Project rename
+## Current namespace
 
-The manuscript, package and command are now LAMMPS2OpenMM / `lammps2openmm`.
-The first source and wheel release is published as version 0.1.0. Existing Python imports
-and the `lammps2amber` command remain compatibility aliases. All 49 regression
-tests pass under the renamed package; the installed wheel also passed a
-small-system conversion/energy check and the legacy API identity check.
-Original benchmark code hashes and the byte-identical numerical-module mapping
-are retained in `software_provenance.json`. Historical logs keep their original
-names and paths. The current implementation supports only the stated
-AMBER-family forms. Native AMBER checks concern finite systems; covalently
-percolating networks require the tested OpenMM periodic geometry.
+The source uses only the `lammps2openmm` Python package and command. Version
+0.1.1 is prepared for the next release; PyPI currently hosts the first release,
+0.1.0. The namespace cleanup removes compatibility aliases and updates temporary
+file prefixes. It does not change numerical operations or the input/output formats.
+Original benchmark hashes and historical logs remain intact in the provenance
+record. The current implementation supports only the stated AMBER-family forms.
+Native AMBER checks concern finite systems; covalently percolating networks
+require the tested OpenMM periodic geometry.

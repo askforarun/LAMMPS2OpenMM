@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lammps2openmm"
-version = "0.1.0"
+version = "0.1.1"
 description = "Convert AMBER-family LAMMPS data to OpenMM using AMBER topology files"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -15,10 +15,9 @@ validation = ["openmm>=8.6"]
 
 [project.scripts]
 lammps2openmm = "lammps2openmm.cli:main"
-lammps2amber = "lammps2openmm.cli:main"
 
 [tool.setuptools]
-packages = ["lammps2openmm", "lammps2amber"]
+packages = ["lammps2openmm"]
 
 [project.urls]
 Repository = "https://github.com/askforarun/LAMMPS2OpenMM"

@@ -80,9 +80,9 @@ For conversion only, omit the extra: `python -m pip install .`.
 The tutorial commands below use files from the repository root, including
 when the converter itself was installed from PyPI.
 
-The package also provides `from lammps2amber import convert, validate` and
-the `lammps2amber` command as compatibility aliases. New scripts should use
-`from lammps2openmm import convert, validate` and `lammps2openmm`.
+The GitHub source prepares version 0.1.1 using only the `lammps2openmm`
+package and command. PyPI currently hosts version 0.1.0; the namespace cleanup
+will be included in the next upload.
 
 Validation additionally requires a LAMMPS executable with the `fourier`
 dihedral style and long-range electrostatics available. Select its name or

@@ -22,7 +22,7 @@ def main():
         if sha256((ROOT / name).read_bytes()).hexdigest() != expected:
             raise ValueError(f"Code changed after collection: {name}")
     selected = {ROOT / name for name in ["LICENSE", "README.md", "pyproject.toml", "MANIFEST.in"]}
-    for folder, suffixes in [("lammps2openmm", {".py"}), ("lammps2amber", {".py"}), ("tests", {".py"}),
+    for folder, suffixes in [("lammps2openmm", {".py"}), ("tests", {".py"}),
                              ("examples", {".data", ".pdb", ".png", ".svg", ".json", ".md", ".py", ".prmtop", ".inpcrd", ".lammps"}),
                              ("docs", {".json", ".png", ".svg"})]:
         selected.update(p for p in (ROOT / folder).rglob("*") if p.is_file() and p.suffix in suffixes)
